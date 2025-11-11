@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/* Apply the Poppins font globally */
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+/* Navbar link styling */
+.nav-link {
+  position: relative;
+  display: inline-block;
+  padding: 8px 14px;
+  color: #374151; /* Tailwind's gray-700 */
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+}
+
+/* Underline animation */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #fd6e0a;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+/* Hover state */
+.nav-link:hover {
+  color: #fd6e0a;
+  background-color: rgba(253, 110, 10, 0.08);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Optional: active link style */
+.nav-link.active {
+  color: #fd6e0a;
+}
+
+.nav-link.active::after {
+  width: 100%;
+}

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@4.12.23/dist/full.min.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Navbar Example</title>
+  </head>
+  <body class="bg-base-200 font-poppins">
+    <div class="navbar bg-base-100 shadow-sm sticky top-0">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h8m-8 6h16"
+              />
+            </svg>
+          </div>
+          <ul
+            tabindex="-1"
+            class="menu menu-sm dropdown-content bg-base-100 rounded-box mt-3 w-52 p-2 shadow"
+          >
+            <li><a class="nav-link">Home</a></li>
+            <li><a class="nav-link">Education</a></li>
+            <li><a class="nav-link">Resume</a></li>
+            <li><a class="nav-link">Project</a></li>
+            <li><a class="nav-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <a class="btn btn-ghost normal-case text-xl">
+          <img src="assets/logo.jpg" alt="Logo" class="h-12 rounded-full" />
+        </a>
+      </div>
+
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 gap-2">
+          <li><a class="nav-link">Home</a></li>
+          <li><a class="nav-link">Education</a></li>
+          <li><a class="nav-link">Resume</a></li>
+          <li><a class="nav-link">Project</a></li>
+          <li><a class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="navbar-end">
+        <a
+          class="btn bg-[#FD6E0A] text-white hover:bg-orange-500 transition-all duration-300"
+        >
+          Download Resume
+        </a>
+      </div>
+    </div>
+
+    <!--Hero section start-->
+    <section>
+      <div
+        class="banner flex flex-col-reverse lg:flex-row items-center justify-between gap-10 px-6 lg:px-24 py-12 bg-[#FFF8F3]"
+      >
+        <div class="banner-content text-center lg:text-left space-y-4">
+          <h4 class="banner-greetings text-lg text-gray-600 font-medium">
+            Hi, I am
+          </h4>
+          <h1 class="banner-title text-4xl lg:text-6xl font-bold text-gray-800">
+            Md Nazmus Salehin <br />
+            <span class="text-blue-500">Toki</span>
+          </h1>
+          <p
+            class="banner-description text-black max-w-md mx-auto lg:mx-0 leading-relaxed"
+          >
+            I’m a CSE student and full-stack developer passionate about turning
+            ideas into real projects. Skilled in Java Swing, web development,
+            databases, and Android apps, I blend creativity with technology.
+            Certified by HubSpot, Programming Hero, and Cisco, I’m always
+            learning and innovating.
+          </p>
+
+          <div
+            class="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start mt-4"
+          >
+            <button
+              class="btn-primary bg-[#FD6E0A] hover:bg-orange-500 text-white px-6 py-3 rounded-lg font-medium flex items-center gap-2 shadow-md transition-all duration-300"
+            >
+              <i class="fa-solid fa-download"></i> Download CV
+            </button>
+            <button
+              class="btn-contact border-2 border-[#FD6E0A] text-[#FD6E0A] hover:bg-[#FD6E0A] hover:text-white px-6 py-3 rounded-lg font-medium flex items-center gap-2 transition-all duration-300"
+            >
+              <i class="fa-solid fa-phone"></i> Contact
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="relative flex justify-center items-center w-80 h-80 lg:w-[700px] lg:h-[700px]"
+        >
+          <img
+            src="assets/header_bg.png"
+            alt="Background Shape"
+            class="absolute inset-0 w-full h-full object-contain"
+          />
+
+          <img
+            src="assets/hero.png"
+            alt="Profile Picture"
+            class="relative z-10 w-60 lg:w-[650px] rounded-full object-cover"
+          />
+        </div>
+      </div>
+    </section>
+    <!--Hero section ends-->
+
+    <!--Education section start-->
+
+    <section id="education" class="m-5">
+      <h1 class="text-center text-4xl font-bold text-black">Education</h1>
+      <div>
+        <div class="card lg:card-side bg-base-100 shadow-sm m-5">
+          <figure>
+            <img
+              src="assets/icons/aiub.jpg"
+              class="w-[350px]"
+              alt="Album"
+            />
+          </figure>
+          <div class="card-body">
+            <h2 class="card-title">Bachelor of Science(Computer Science and Engineer)</h2>
+            <p>Mejor:Not Decleared yet <br> CGPA:3.15 </p>
+            
+          </div>
+        </div>
+        <div class="card lg:card-side bg-base-100 shadow-sm m-5">
+          
+          <div class="card-body">
+            <h2 class="card-title">Higher Secondary Certificate(Science)</h2>
+            <p>GPA:4.92</p>
+
+            <p>Assistant General Secretary: KGCC Debating Club</p>
+            
+          </div>
+          <figure>
+            <img
+              src="assets/icons/kgcc.jpg"
+              class="w-[350px]"
+              alt="Album"
+            />
+          </figure>
+        </div>
+        <div class="card lg:card-side bg-base-100 shadow-sm m-5">
+          <figure>
+            <img
+              src="assets/icons/bgpsc.png"
+              class="w-[350px]"
+              alt="Album"
+            />
+          </figure>
+          <div class="card-body">
+            <h2 class="card-title">Secondary School Certificate(Science)</h2>
+            <p>GPA:4.72</p>
+
+            <p>Vice President: BGPSC Debating Forum</p>
+            
+          </div>
+        </div>
+        <div class="card lg:card-side bg-base-100 shadow-sm m-5">
+          <figure>
+            <img
+              src="#"
+              alt="Border "
+            />
+          </figure>
+          <div class="card-body">
+            <h2 class="card-title">New album is released!</h2>
+            <p>Click the button to listen on Spotiwhy app.</p>
+            <div class="card-actions justify-end">
+              <button class="btn btn-primary">Listen</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Education section ends-->
+  </body>
+</html>
